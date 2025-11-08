@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title> Music Player Desing</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="media"></script>
+    </head>
+    <body>
+        <div class="container">
+           <div class="music-player">
+<nav>
+    <div class="circle">
+        <i class="C"></i>
+    </div>
+    <div class="circle">
+        <i class ="fa-solid fa-bars"></i>
+    </div>
+</nav>
+<img src="media/thumbnail.png" class="song-img">
+    <h1>despacito</h1>
+    <p>Luis Fonsi Ft. Puerto Rianc</p>
+    
+    <audio controls Id="song">
+        
+        <source src="media/ABC.mp3" type="audio/mpeg">
+    </audio>
+       <input type="range" value="0" id="progress">
+       <div class="controles">
+        <div><img src="media/A.png" ><i class="B.png"></i></div>
+        <div ><img id="ctrlIcon" src="media/C.png" onclick="playPause()" width="50" /></div>
+        <div><img src="media/A.png" ></div>
+       </div>
+           </div> 
+        </DIV>
+        <script src="java.js"></script>
+    </body>
+</html>
